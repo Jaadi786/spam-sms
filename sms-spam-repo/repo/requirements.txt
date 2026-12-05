@@ -1,0 +1,7 @@
+# Tested with Python 3.11 and 3.12
+pandas~=3.1
+numpy>=2.4,<3
+scikit-learn~=1.9.1
+nltk~=3.10
+matplotlib~=3.11
+streamlit~=1.67
